@@ -15,7 +15,7 @@ I believe in learning by doing, so I'm constantly looking for opportunities to g
 - **Copywriting & storytelling:** Turning ideas into words that connect, communicate, and leave an impression.
 - **Creative exploration:** Experimenting with visual concepts, digital products, and AI-assisted creative workflows.
 
-### SELECTED PROJECTS & EXPERIMENTS
+### PROJECTS
 
 - **Starloom** - An inventory and sales management platform for small creative businesses to manage their products, track stock, record sales, and monitor business performance in one place.
 
@@ -33,16 +33,16 @@ Front-end development · UI/UX · Product design · AI-assisted design
 
 ### TOOLS & TECHNOLOGIES
 
-**Languages:** Python, Java, C, PHP, SQL
+**Languages:** Python, Java, C
 
 **Development:** HTML, CSS, JavaScript, Next.js, WordPress, PostgreSQL, MySQL
 
 **Design:** Figma, Canva, Google AI Studio
 
-**Creative tools:** ChatGPT, Gemini, Claude
+**Other tools:** ChatGPT, Gemini, Claude
 
 ### FIND ME ELSEWHERE
 
-[Portfolio](https://abishafaisal.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abisha-faisal) · [Email](mailto:abish7478@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/abisha-faisal) · [Email](mailto:abish7478@gmail.com)
 
 *always learning*
